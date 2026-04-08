@@ -1,0 +1,41 @@
+// Top-level build file where you can add configuration options common to all sub-projects/modules.
+
+buildscript {
+    ext.kotlin_version             = '2.0.0'
+    ext.agp_version                = '8.7.2'
+    ext.hilt_version               = '2.51.1'
+    ext.ktlint_plugin_version      = '12.1.1'
+
+
+    repositories {
+        mavenCentral()
+        google()
+        gradlePluginPortal()
+    }
+    dependencies {
+        classpath "com.android.tools.build:gradle:$agp_version"
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
+        classpath "org.jetbrains.kotlin:compose-compiler-gradle-plugin:$kotlin_version"
+
+        classpath "com.google.dagger:hilt-android-gradle-plugin:$hilt_version"
+
+        // ktlint Gradle plugin
+        classpath "org.jlleitschuh.gradle:ktlint-gradle:$ktlint_plugin_version"
+    }
+}
+
+// Project-level ext — accessible to all submodules as $hilt_version
+ext {
+    hilt_version = '2.51.1'
+}
+
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+tasks.register("clean", Delete) {
+    delete(layout.buildDirectory)
+}

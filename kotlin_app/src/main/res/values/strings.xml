@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Mobile Coding Challenge</string>
+    <string name="posts_title">Posts</string>
+    <string name="retry">Retry</string>
+    <string name="refresh">Refresh</string>
+
+    <!-- Offline banner -->
+    <string name="error_no_internet">No internet connection</string>
+
+    <!-- Full-screen error states -->
+    <string name="error_offline_no_data">You\'re offline and there\'s no cached data available.</string>
+    <string name="error_no_posts">No posts available. Pull down to refresh.</string>
+    <string name="error_login_failed">Login failed. Please retry.</string>
+    <string name="error_posts_fetch_failed">Could not load posts. Please retry.</string>
+
+    <!-- Footer error banner (non-blocking — shown over stale data) -->
+    <string name="error_footer_login_failed">Login failed — showing cached data.</string>
+    <string name="error_footer_posts_failed">Could not refresh posts — showing cached data.</string>
+</resources>
